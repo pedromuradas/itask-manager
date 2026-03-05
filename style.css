@@ -1,0 +1,62 @@
+body {
+    background-color:rgba(95, 93, 93, 0.597);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+   
+}
+
+h1 {
+    font-size: 50px;
+    text-align: center;
+    color:darkblue;
+    font-family:"Orbitron", sans-serif;
+}
+
+input {
+    width: 550px;
+    padding: 18px;
+    margin-top: 6px;
+    border-radius: 12px;
+    background-color:darkblue;
+    color: gray;
+    opacity: 1.0;
+    font-size: 14px;
+    font-family:"Poppins", sans-serif;
+}
+
+input::placeholder {
+    color:gray;
+}
+
+button {
+    padding: 15px;
+    border-radius: 9px;
+    display: block;
+    margin-top: 20px;
+    background-color:gray;
+}
+
+li {
+    background-color: darkblue;
+    list-style: none;
+    border: 250px;
+    padding: 18px;
+    margin-top: 6px;
+    border-radius: 12px;
+    font-family: "Poppins", sans-serif;
+    color:darkgray;
+    list-style:none;                           
+}
+
+.concluida {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+input[type="checkbox"] {
+    width: 25px;
+    height: 15px;
+    border-width: 300px;
+}
